@@ -1,0 +1,166 @@
+{
+  "request": {
+    "role": "Software engineer",
+    "location": "Texas",
+    "country": "us"
+  },
+  "summary": "Based on 60 analysed postings in Texas, the market for Software engineer features Maximus as the top employer with 12 postings. Please note that the pay figures are the jobs provider's estimates rather than employer-stated salaries.",
+  "insights": [
+    {
+      "text": "Maximus leads hiring with 12 postings out of 60.",
+      "confidence": "Medium",
+      "postings": 12
+    },
+    {
+      "text": "Data science is requested in 12 out of 60 postings.",
+      "confidence": "Medium",
+      "postings": 12
+    },
+    {
+      "text": "AWS appears as a key requirement in 7 out of 60 postings.",
+      "confidence": "Low",
+      "postings": 7
+    },
+    {
+      "text": "The pay figures are the jobs provider's estimates rather than employer-stated salaries, based on 60 analysed postings.",
+      "confidence": "Low",
+      "postings": 60
+    }
+  ],
+  "recommendations": {
+    "title": "Software engineer",
+    "salary_band": "USD 128809 to 215888 per year",
+    "skills": [
+      "data science",
+      "aws",
+      ".net",
+      "c#",
+      "sql server"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "With 60 postings and a provider-estimated median salary of USD 153400 per year, competition for talent is notable.",
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you looking for, such as software or mechanical?",
+      "Which city or area in Texas should we search in?"
+    ],
+    "answers_given": [
+      "Software engineer, backend or full stack, not civil or mechanical",
+      "Austin and Dallas are fine, remote across Texas is better"
+    ],
+    "postings_analysed": 60,
+    "search": {
+      "what_query": "Software Engineer",
+      "where_query": "Texas",
+      "title_variants": [
+        "Backend Developer",
+        "Full Stack Engineer",
+        "Software Developer",
+        "Application Engineer",
+        "Java Developer"
+      ],
+      "days_back": 14,
+      "target_postings": 60,
+      "country": "us"
+    },
+    "fetch_attempts": 1,
+    "broaden_rounds": 0,
+    "assumptions": [
+      "Salary period is inferred from the amount: under 1,000 treated as hourly, under 100,000 as monthly, otherwise annual.",
+      "Skills are counted once per posting, from the posting text only.",
+      "Pay statistics prefer salaries the employer disclosed; if none are disclosed, the brief says so and falls back to Adzuna estimates, labelled as estimates.",
+      "Confidence is capped by evidence: Low under 20 percent of postings, at most Medium under 50 percent."
+    ],
+    "errors": [],
+    "notes": []
+  },
+  "stats": {
+    "role": "Software engineer",
+    "location": "Texas",
+    "postings_analysed": 60,
+    "date_range": {
+      "earliest": "2026-12-11",
+      "latest": "2026-12-11"
+    },
+    "top_employers": [
+      {
+        "company": "Maximus",
+        "postings": 12
+      },
+      {
+        "company": "Pinnacle Technical Resources",
+        "postings": 9
+      },
+      {
+        "company": "HII's Mission Technologies division",
+        "postings": 7
+      },
+      {
+        "company": "JPMorgan Chase Bank, N.A.",
+        "postings": 4
+      },
+      {
+        "company": "Cinter Career",
+        "postings": 2
+      }
+    ],
+    "salary": {
+      "median": 153400,
+      "p25": 128809,
+      "p75": 215888,
+      "disclosed_share": 0,
+      "n": 60,
+      "currency": "USD",
+      "basis": "provider_estimated"
+    },
+    "top_skills": [
+      {
+        "skill": "data science",
+        "postings": 12
+      },
+      {
+        "skill": "aws",
+        "postings": 7
+      },
+      {
+        "skill": ".net",
+        "postings": 6
+      },
+      {
+        "skill": "c#",
+        "postings": 5
+      },
+      {
+        "skill": "sql server",
+        "postings": 5
+      },
+      {
+        "skill": "rest apis",
+        "postings": 4
+      },
+      {
+        "skill": "typescript",
+        "postings": 4
+      },
+      {
+        "skill": "vue.js",
+        "postings": 4
+      },
+      {
+        "skill": "agile",
+        "postings": 3
+      },
+      {
+        "skill": "devops",
+        "postings": 3
+      }
+    ],
+    "currency": "USD",
+    "salaries_disclosed": 0,
+    "salaries_estimated_by_provider": 60,
+    "thin_evidence": false,
+    "fetch_attempts": 1,
+    "broaden_rounds": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "questions": [
+    "What specific type of engineering role are you looking for, such as software or mechanical?",
+    "Which city or area in Texas should we search in?"
+  ],
+  "answers": [
+    "Software engineer, backend or full stack, not civil or mechanical",
+    "Austin and Dallas are fine, remote across Texas is better"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "country": "in"
+  },
+  "summary": "Analysis of 60 postings for Data Analyst in Bangalore, India shows a median salary of INR 1575000 per year based on 6 provider estimates. Note that these pay figures are the jobs provider's estimates rather than employer-stated salaries.",
+  "insights": [
+    {
+      "text": "ETL appears as a required skill in 7 out of 60 analysed postings.",
+      "confidence": "Low",
+      "postings": 7
+    },
+    {
+      "text": "Python is requested in 6 out of 60 analysed postings.",
+      "confidence": "Low",
+      "postings": 6
+    },
+    {
+      "text": "SQL is mentioned in 6 out of 60 analysed postings.",
+      "confidence": "Low",
+      "postings": 6
+    },
+    {
+      "text": "Natwest Group is the top employer with 6 postings out of the 60 analysed.",
+      "confidence": "Low",
+      "postings": 6
+    }
+  ],
+  "recommendations": {
+    "title": "Data Analyst",
+    "salary_band": "INR 1300000 to 1812500 per year",
+    "skills": [
+      "etl",
+      "python",
+      "sql",
+      "databricks",
+      "power bi"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "With 60 postings analysed and a median salary of INR 1575000 per year, hiring is competitive.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 60,
+    "search": {
+      "what_query": "Data Analyst",
+      "where_query": "Bangalore",
+      "title_variants": [
+        "Business Analyst",
+        "Data Analytics Specialist",
+        "BI Analyst",
+        "Data Insight Analyst",
+        "Junior Data Analyst"
+      ],
+      "days_back": 14,
+      "target_postings": 60,
+      "country": "in"
+    },
+    "fetch_attempts": 1,
+    "broaden_rounds": 0,
+    "assumptions": [
+      "Salary period is inferred from the amount: under 1,000 treated as hourly, under 100,000 as monthly, otherwise annual.",
+      "Skills are counted once per posting, from the posting text only.",
+      "Pay statistics prefer salaries the employer disclosed; if none are disclosed, the brief says so and falls back to Adzuna estimates, labelled as estimates.",
+      "Confidence is capped by evidence: Low under 20 percent of postings, at most Medium under 50 percent."
+    ],
+    "errors": [],
+    "notes": []
+  },
+  "stats": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "postings_analysed": 60,
+    "date_range": {
+      "earliest": "2026-12-05",
+      "latest": "2026-12-11"
+    },
+    "top_employers": [
+      {
+        "company": "Natwest Group",
+        "postings": 6
+      },
+      {
+        "company": "Cognizant",
+        "postings": 2
+      },
+      {
+        "company": "Labcorp",
+        "postings": 2
+      },
+      {
+        "company": "MiQ",
+        "postings": 2
+      },
+      {
+        "company": "MongoDB",
+        "postings": 2
+      }
+    ],
+    "salary": {
+      "median": 1575000,
+      "p25": 1300000,
+      "p75": 1812500,
+      "disclosed_share": 0,
+      "n": 6,
+      "currency": "INR",
+      "basis": "provider_estimated"
+    },
+    "top_skills": [
+      {
+        "skill": "etl",
+        "postings": 7
+      },
+      {
+        "skill": "python",
+        "postings": 6
+      },
+      {
+        "skill": "sql",
+        "postings": 6
+      },
+      {
+        "skill": "databricks",
+        "postings": 3
+      },
+      {
+        "skill": "power bi",
+        "postings": 3
+      },
+      {
+        "skill": "pyspark",
+        "postings": 3
+      },
+      {
+        "skill": "elt",
+        "postings": 2
+      },
+      {
+        "skill": "machine learning",
+        "postings": 2
+      },
+      {
+        "skill": "modelling",
+        "postings": 2
+      },
+      {
+        "skill": "apache spark",
+        "postings": 1
+      }
+    ],
+    "currency": "INR",
+    "salaries_disclosed": 0,
+    "salaries_estimated_by_provider": 6,
+    "thin_evidence": false,
+    "fetch_attempts": 1,
+    "broaden_rounds": 0
+  }
+}
