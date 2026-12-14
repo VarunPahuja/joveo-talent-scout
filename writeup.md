@@ -37,10 +37,10 @@ already specific, the node is skipped entirely by the routing edge, and the samp
 - **Salary inference is a heuristic.** Adzuna does not say whether a number is hourly, monthly
   or annual, so I infer it from magnitude. That is right for the markets I tested and wrong for
   currencies with different scales. It is written into every brief's assumptions.
-- **Most pay data is estimated, not disclosed.** In the Bangalore sample only 6 of 60 postings
-  disclosed a salary. The brief says so, and when nothing is disclosed it labels the fallback
-  figures as the provider's estimates. A client reading the median without that label would be
-  misled, which is why the label is in the summary as well as the numbers block.
+- **Most pay data is estimated, not disclosed.** In the Bangalore sample none of the 60 postings
+  disclosed a salary, so the median and quartiles rest on six provider estimates. The brief says
+  so in the summary as well as the numbers block, because a client reading the median without
+  that label would be misled.
 - **Skill extraction is model judgement.** It is consistent and normalises obvious variants, but
   it will miss skills that a posting only implies. A dictionary-based pass would be more
   predictable and less complete.
